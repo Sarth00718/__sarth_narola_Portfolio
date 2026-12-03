@@ -4,9 +4,9 @@
 
 export const PROFILE = {
   name: 'Sarth Narola',
-  title: 'Full Stack Developer & AI Engineer',
-  tagline: 'Building Scalable AI-Powered Web Applications',
-  roles: ['Software Engineer', 'MERN Developer', 'AI Enthusiast', 'Problem Solver'],
+  title: 'Full Stack Developer | AI/ML | DevOps & MLOps',
+  tagline: 'Building Scalable Full-Stack, AI & Production MLOps Systems',
+  roles: ['Software Engineer', 'MERN Developer', 'AI/ML Engineer', 'DevOps & MLOps'],
   email: 'sarthnarola018@gmail.com',
   nirmaEmail: '23bce194@nirmauni.ac.in',
   rollNo: '23BCE194',
@@ -21,14 +21,14 @@ export const PROFILE = {
   cgpa: '9.11',
   graduationYear: '2027',
   summary:
-    'Final-year Computer Science student specializing in Full Stack Development and AI/ML systems. Experienced in building production-ready applications with MERN stack, RAG pipelines, and modern AI frameworks. Selected for Amazon ML Summer School 2025.',
+    'Final-year Computer Science student specializing in Full Stack Development, AI/ML systems, and DevOps/MLOps. Experienced in building MERN applications, RAG pipelines, containerized deployments, CI/CD automation, and monitored ML workflows. Selected for Amazon ML Summer School 2025.',
   expertise: [
     'Full Stack Development (MERN)',
-    'AI/ML Integration (RAG, LangChain)',
-    'System Design & Architecture',
-    'RESTful API Development',
-    'Database Design & Optimization',
-    'Cloud Deployment (Vercel, Render)',
+    'AI/ML & RAG Systems',
+    'DevOps & Cloud Infrastructure',
+    'CI/CD Automation',
+    'MLOps & Model Monitoring',
+    'System Design & API Development',
   ],
   lookingFor: [
     'Software Development Engineer roles',
@@ -166,13 +166,52 @@ export const SKILL_CATEGORIES = [
     ],
   },
   {
+    id: 'devops',
+    label: 'DevOps & Cloud',
+    icon: '☁️',
+    color: '#a78bfa',
+    bg: 'rgba(167,139,250,0.1)',
+    border: 'rgba(167,139,250,0.25)',
+    skills: [
+      'Docker',
+      'Docker Compose',
+      'Kubernetes',
+      'Jenkins',
+      'CI/CD',
+      'AWS',
+      'Nginx',
+      'Terraform',
+      'Git & GitHub',
+      'Linux',
+    ],
+  },
+  {
+    id: 'mlops',
+    label: 'MLOps',
+    icon: '🔄',
+    color: '#ec4899',
+    bg: 'rgba(236,72,153,0.1)',
+    border: 'rgba(236,72,153,0.25)',
+    skills: [
+      'MLflow',
+      'DVC',
+      'Feast',
+      'Evidently AI',
+      'Prometheus',
+      'Grafana',
+      'Model Monitoring',
+      'Model Deployment',
+      'Data & Model Versioning',
+    ],
+  },
+  {
     id: 'tools',
-    label: 'Tools & DevOps',
+    label: 'Tools',
     icon: '🛠️',
     color: '#3b82f6',
     bg: 'rgba(59,130,246,0.1)',
     border: 'rgba(59,130,246,0.25)',
-    skills: ['Git & GitHub','Docker', 'Cloudinary', 'Firebase', 'Postman', 'Vercel', 'Render', 'VS Code'],
+    skills: ['Cloudinary', 'Firebase', 'Postman', 'Vercel', 'Render', 'VS Code'],
   },
 ];
 
@@ -202,7 +241,21 @@ export const SKILL_PROFICIENCY = [
   { name: 'Git/GitHub', level: 90, category: 'DevOps' },
   { name: 'Docker', level: 85, category: 'DevOps' },
   { name: 'Vercel', level: 85, category: 'DevOps' },
+  { name: 'Docker Compose', level: 75, category: 'DevOps' },
+  { name: 'Linux', level: 75, category: 'DevOps' },
   { name: 'AWS Basics', level: 65, category: 'DevOps' },
+  { name: 'Jenkins', level: 65, category: 'DevOps' },
+  { name: 'Kubernetes', level: 60, category: 'DevOps' },
+  { name: 'Nginx', level: 60, category: 'DevOps' },
+  { name: 'Terraform', level: 45, category: 'DevOps' },
+
+  // MLOps
+  { name: 'MLflow', level: 70, category: 'MLOps' },
+  { name: 'DVC', level: 65, category: 'MLOps' },
+  { name: 'Evidently AI', level: 60, category: 'MLOps' },
+  { name: 'Prometheus', level: 60, category: 'MLOps' },
+  { name: 'Grafana', level: 60, category: 'MLOps' },
+  { name: 'Feast', level: 55, category: 'MLOps' },
 ];
 
 export const CORE_PROJECTS = [
@@ -410,6 +463,39 @@ export const HACKATHON_PROJECTS = [
 ];
 
 export const ML_PROJECTS = [
+  {
+    id: 'featureguard',
+    emoji: '🛡️',
+    title: 'FeatureGuard',
+    subtitle: 'End-to-End MLOps Pipeline & Drift Monitoring Platform',
+    category: 'MLOps & Machine Learning',
+    techTags: [
+      'Python',
+      'Scikit-learn',
+      'FastAPI',
+      'Docker',
+      'Jenkins',
+      'MLflow',
+      'DVC',
+      'Feast',
+      'Evidently AI',
+      'Prometheus',
+      'Grafana',
+      'Kubernetes',
+    ],
+    description:
+      'Automated ML workflow and deployment platform integrating experiment tracking, data and model versioning, feature serving, drift detection, observability, and CI/CD.',
+    highlights: [
+      'Automated ML workflow and deployment',
+      'Experiment tracking and model management using MLflow',
+      'Data and model versioning using DVC',
+      'Feature management using Feast',
+      'Data and model drift detection using Evidently AI',
+      'Monitoring metrics using Prometheus and Grafana',
+      'Containerized deployment using Docker and Kubernetes',
+      'CI/CD automation using Jenkins',
+    ],
+  },
   {
     id: 'wine-quality',
     emoji: '🍷',

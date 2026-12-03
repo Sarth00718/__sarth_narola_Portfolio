@@ -34,6 +34,11 @@ export default function Skills() {
       accent: '#A78BFA',
       items: SKILL_PROFICIENCY.filter((skill) => skill.category === 'DevOps'),
     },
+    {
+      title: 'MLOps',
+      accent: '#EC4899',
+      items: SKILL_PROFICIENCY.filter((skill) => skill.category === 'MLOps'),
+    },
   ];
 
   return (
