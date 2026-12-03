@@ -481,6 +481,7 @@ export const ML_PROJECTS = [
     ],
     description:
       'Automated ML workflow and deployment platform integrating experiment tracking with MLflow, CI/CD with Jenkins, containerized deployment with Docker and Kubernetes, Nginx reverse proxy, and monitoring with Prometheus and Grafana.',
+    githubUrl: 'https://github.com/Sarth00718/FeatureGuard',
     highlights: [
       'Automated ML workflow and deployment',
       'Experiment tracking and model management using MLflow',
@@ -544,6 +545,24 @@ export const ML_PROJECTS = [
 ];
 
 export const DSA_PROJECTS = [
+  {
+    id: 'breaking-down-grammars',
+    icon: '🔤',
+    title: 'Breaking Down Grammars',
+    subtitle: 'Interactive Top-Down & Bottom-Up Parser Tool',
+    techTags: ['Compiler Design', 'LL(1)', 'LR(0) / SLR', 'CLR / LALR'],
+    category: 'DSA & CS Fundamentals',
+    description:
+      'An interactive compiler design tool for breaking down context-free grammars across top-down (LL(1)) and bottom-up (LR(0), SLR, CLR, LALR) parsers.',
+    githubUrl: 'https://github.com/Sarth00718/Interactive-LL-1-Grammer-Parser-Tool',
+    liveUrl: 'https://breaking-down-grammars.vercel.app/',
+    highlights: [
+      'Top-down parsing support with LL(1)',
+      'Bottom-up parsing support with LR(0), SLR, CLR, and LALR',
+      'Interactive grammar breakdown for compiler design workflows',
+      'Live web deployment on Vercel',
+    ],
+  },
   {
     id: 'tournament-graph',
     icon: '📊',
